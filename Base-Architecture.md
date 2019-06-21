@@ -1,13 +1,77 @@
 Base Architecture is all the configuration and functionality that will be available but maybe not enabled from all potential UIs built from pacifica-userinterface-core.
 
+## Configuration
+### Security
+
+### Performance
+- [ ] Caching
+- [ ] Advanced CSS/JS aggregation - https://www.drupal.org/project/advagg
+- [ ] Image styles
+
+***
+
 ## Core Modules
+- [ ] Actions
+- [ ] Automated Cron
+- [ ] BigPipe
+- [ ] Block
+- [ ] Breakpoint
+- [ ] CKEditor
+- [ ] Color
+- [ ] Contact
+- [ ] Content Moderation
+- [ ] Contextual Links
+- [ ] Custom Block
+- [ ] Custom Menu Links
+- [ ] Field
+- [ ] Field UI
+- [ ] Filter
+- [ ] Inline Form Errors
+- [ ] Internal Dynamic Page Cache
+- [ ] Layout Builder
+- [ ] Layout Discovery
+- [ ] Media
+- [ ] Menu UI
+- [ ] Node
+- [ ] Path
+- [ ] Quick Edit
+- [ ] RDF
+- [ ] Responsive Image
+- [ ] Search
+- [ ] Syslog
+- [ ] System
+- [ ] Taxonomy
+- [ ] Testing
+- [ ] Text Editor
+- [ ] Toolbar
+- [ ] User
+- [ ] Views
+- [ ] Views UI
+- [ ] Workflows
+
+### CORE (EXPERIMENTAL)
+- [ ] Workspaces
+
+### FIELD TYPES
+- [ ] Datetime
+- [ ] Datetime Range
+- [ ] File
+- [ ] Image
+- [ ] Link
+- [ ] Options
+- [ ] Telephone
+- [ ] Text
+
+### Services
+- [ ] JSON:API
+- [ ] RESTful Web Services
+
+***
 
 ## Contributed Modules
 ### Utilities
 - [ ] Token - https://www.drupal.org/project/token
 - [ ] Ctools - https://www.drupal.org/project/ctools
-- [ ] PathAuto - https://www.drupal.org/project/pathauto
-- [ ] Redirect - https://www.drupal.org/project/redirect
 - [ ] Entity Reference Revisions - https://www.drupal.org/project/entity_reference_revisions
 - [ ] Paragraphs - https://www.drupal.org/project/paragraphs
 - [ ] Field Groups - https://www.drupal.org/project/field_group
@@ -41,9 +105,18 @@ Base Architecture is all the configuration and functionality that will be availa
 
 ### SEO & Accessibility
 - [ ] MetaTag - https://www.drupal.org/project/metatag
-- [ ] Simple XML Sitemap - https://www.drupal.org/project/simple_sitemap
 - [ ] XML Sitemap - https://www.drupal.org/project/xmlsitemap
 - [ ] Sitemap - https://www.drupal.org/project/sitemap
+- [ ] PathAuto - https://www.drupal.org/project/pathauto
+- [ ] Redirect - https://www.drupal.org/project/redirect
+- [ ] hRefLang - https://www.drupal.org/project/hreflang
+- [ ] Easy Breadcrumbs - https://www.drupal.org/project/easy_breadcrumb
+- [ ] linkit - https://www.drupal.org/project/linkit
+- [ ] W3c Validator - https://www.drupal.org/project/w3c_validator
+- [ ] Search 404 - https://www.drupal.org/project/search404
+- [ ] Yoast - https://www.drupal.org/project/yoast_seo
+
+***
 
 ## Vocabularies
 ### Crossing ALL content
@@ -60,6 +133,8 @@ Base Architecture is all the configuration and functionality that will be availa
 - [ ] **Software Type** - A controlled multi-select hierarchal vocabulary (ontology) that provides a framework for Software content.
 - [ ] **Resource Type** - A controlled multi-select hierarchal vocabulary (ontology) that provides a framework for Resource content.
 
+***
+
 ## Content Types - All fields are required unless marked as optional
 - [ ] **Dataset** - Title, Summary, Image, DOI, Projects(entity ref), Persons(entity ref), Organizations(entity ref), Publications(entity ref), Data Source(entity ref), Software(entity ref), Resource(entity ref), Category(Voc), Tags(Voc), Files(refs to Pacifica files)
 - [ ] **Project** - Title, Summary, Image, DOI, Datasets(entity ref), Persons(entity ref), Organizations(entity ref), Publications(entity ref), Data Source(entity ref), Software(entity ref), Resource(entity ref), Category(Voc), Tags(Voc)
@@ -71,5 +146,3 @@ Base Architecture is all the configuration and functionality that will be availa
 - [ ] **Resource** - Title, Summary, Image, DOI, Datasets(entity ref), Projects(entity ref), Persons(entity ref), Organizations(entity ref), Publications(entity ref), Data Source(entity ref), Software(entity ref), Category(Voc), Tags(Voc)
 
 ## Relationships
-
-## Solr
