@@ -3,8 +3,47 @@ Base Architecture is all the configuration and functionality that will be availa
 ## Core Modules
 
 ## Contributed Modules
+### Utilities
+- [ ] Token - https://www.drupal.org/project/token
+- [ ] Ctools - https://www.drupal.org/project/ctools
+- [ ] PathAuto - https://www.drupal.org/project/pathauto
+- [ ] Redirect - https://www.drupal.org/project/redirect
+- [ ] Entity Reference Revisions - https://www.drupal.org/project/entity_reference_revisions
+- [ ] Paragraphs - https://www.drupal.org/project/paragraphs
+- [ ] Field Groups - https://www.drupal.org/project/field_group
+- [ ] Webform - https://www.drupal.org/project/webform
+- [ ] Google Analytics - https://www.drupal.org/project/google_analytics
+- [ ] Entity Browser - https://www.drupal.org/project/entity_browser
+- [ ] Inline Entity Form - https://www.drupal.org/project/inline_entity_form
 
-### SEO
+### Security
+- [ ] CAPTCHA - https://www.drupal.org/project/captcha
+- [ ] reCAPTCHA - http://drupal.org/project/recaptcha
+
+### User Experience UX
+- [ ] Better Exposed Filters - https://www.drupal.org/project/better_exposed_filters
+- [ ] Views Infinite Scroll - https://www.drupal.org/project/views_infinite_scroll
+- [ ] Display Suite - https://www.drupal.org/project/ds
+
+### Administration UX & tools
+- [ ] Diff - https://www.drupal.org/project/diff
+- [ ] Scheduler - https://www.drupal.org/project/scheduler
+- [ ] Views Bulk Operations - https://www.drupal.org/project/views_bulk_operations
+- [ ] Admin Toolbar - https://www.drupal.org/project/admin_toolbar
+
+### Fields
+- [ ] Address - https://www.drupal.org/project/address
+
+### Search
+- [ ] Search API - https://www.drupal.org/project/search_api
+- [ ] Search API Solr Search - https://www.drupal.org/project/search_api_solr
+- [ ] Facets - https://www.drupal.org/project/facets
+
+### SEO & Accessibility
+- [ ] MetaTag - https://www.drupal.org/project/metatag
+- [ ] Simple XML Sitemap - https://www.drupal.org/project/simple_sitemap
+- [ ] XML Sitemap - https://www.drupal.org/project/xmlsitemap
+- [ ] Sitemap - https://www.drupal.org/project/sitemap
 
 ## Vocabularies
 ### Crossing ALL content
